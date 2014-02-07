@@ -1,3 +1,3 @@
 Welcome to the pyart wiki!
 
-[[SimpleInstallAnaconda]]
+[Simple install of Py-ART using Anaconda](SimpleInstallAnaconda)
