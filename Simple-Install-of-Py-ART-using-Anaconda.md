@@ -28,3 +28,18 @@ conda install -c jjhelmus pyart
 ```
 
 Py-ART should now be installed on your system.
+
+
+## Linux
+
+To install Py-ART on Linux:
+
+* Download and install [Anaconda](http://continuum.io/downloads)
+* From a shell run the following commands, answer Y when asked to install additional packages:
+```
+conda update conda
+conda install basemap
+conda install -c jjhelmus pyart
+``` 
+
+Py-ART should now be installed on your system.
