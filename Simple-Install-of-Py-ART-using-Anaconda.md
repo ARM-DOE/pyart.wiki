@@ -1,5 +1,3 @@
-# Simple Install of Py-ART using Anaconda
-
 This page describes the steps required to install Py-ART using Anaconda.
 
 ## Mac OS X
