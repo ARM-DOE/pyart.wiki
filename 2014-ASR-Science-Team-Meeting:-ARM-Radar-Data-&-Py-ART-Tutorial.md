@@ -1,12 +1,12 @@
-# Information for the 2014 ASR Science Team Meeting Py-ART tutorial
+## Information for the 2014 ASR Science Team Meeting Py-ART tutorial
 
 Before the meeting we ask that tutorial participants please try to install Py-ART and quickly test that the IPython notebooks run on your system, instructions for both tasks are included below:
 
-## Installing Py-ART. 
+### Installing Py-ART. 
 
 Please follow the instructions on the [Simple Install of Py-ART using Anaconda](SimpleInstallAnaconda) page to install Py-ART on your computer.  Instructions are available for Mac OS X, Windows, and Linux.  Although there are other methods for installing Py-ART, we ask that you follow these instructions so that all participants have the same Python environment and Py-ART version installed at the tutorial.  If you have any problems with the install please contact Jonathan Helmus (jhelmus@anl.gov).
 
-## Testing out the tutorial IPython notebooks
+### Testing out the tutorial IPython notebooks
 
 We will be using the [IPython notebook](http://ipython.org/notebook) for our tutorial, this software was installed with Anaconda.  Before the tutorial it would be most helpful if you could verify that your system is correctly set up and can run these notebooks.  If you cannot get these notebook to work before the tutorial please see Scott Collis at the conference and he can check your setup.
 
