@@ -1,4 +1,4 @@
-## Information for the 2014 ASR Science Team Meeting Py-ART tutorial
+## Before the meeting
 
 Before the meeting we ask that tutorial participants please try to install Py-ART and quickly test that the IPython notebooks run on your system, instructions for both tasks are included below:
 
