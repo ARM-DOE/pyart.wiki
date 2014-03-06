@@ -4,7 +4,7 @@ Before the meeting we ask that tutorial participants please try to install Py-AR
 
 ### Installing Py-ART. 
 
-Please follow the instructions on the [Simple Install of Py-ART using Anaconda](SimpleInstallAnaconda) page to install Py-ART on your computer.  Instructions are available for Mac OS X, Windows, and Linux.  Although there are other methods for installing Py-ART, we ask that you follow these instructions so that all participants have the same Python environment and Py-ART version installed at the tutorial.  If you have any problems with the install please contact Jonathan Helmus (jhelmus@anl.gov).
+Please follow the instructions on the [Simple Install of Py-ART using Anaconda](Simple-Install-of-Py-ART-using-Anaconda) page to install Py-ART on your computer.  Instructions are available for Mac OS X, Windows, and Linux.  Although there are other methods for installing Py-ART, we ask that you follow these instructions so that all participants have the same Python environment and Py-ART version installed at the tutorial.  If you have any problems with the install please contact Jonathan Helmus (jhelmus@anl.gov).
 
 ### Testing out the tutorial IPython notebooks
 
