@@ -35,7 +35,7 @@ Py-ART should now be installed on your system.
 To install Py-ART on machines running Linux:
 
 * Download and install [Anaconda](http://continuum.io/downloads)
-* From a Terminal run the following commands, answer Y when asked to install additional packages:
+* From a terminal run the following commands, answer Y when asked to install additional packages:
 ```
 conda update conda
 conda install -c https://conda.binstar.org/jjhelmus pyart
