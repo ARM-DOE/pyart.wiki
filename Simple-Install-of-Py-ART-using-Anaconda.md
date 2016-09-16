@@ -8,7 +8,7 @@ To install Py-ART on Macs running OS X:
 * From a Terminal run the following commands, answer Y when asked to install additional packages:
 ```
 conda update conda
-conda install -c https://conda.binstar.org/jjhelmus pyart
+conda install -c conda-forge arm_pyart
 conda install basemap
 ``` 
 
@@ -24,7 +24,7 @@ To install Py-ART on machines running Windows:
 ```
 conda update conda
 conda install basemap netcdf4
-conda install -c https://conda.binstar.org/jjhelmus pyart
+conda install -c conda-forge arm_pyart
 ```
 
 Py-ART should now be installed on your system.
@@ -38,7 +38,7 @@ To install Py-ART on machines running Linux:
 * From a terminal run the following commands, answer Y when asked to install additional packages:
 ```
 conda update conda
-conda install -c https://conda.binstar.org/jjhelmus pyart
+conda install -c conda-forge arm_pyart
 conda install basemap
 ``` 
 
